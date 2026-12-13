@@ -107,6 +107,6 @@ The scope guard is a safeguard, not a substitute for authorization.
 
 ## Authors
 
-Fiza Iman – request engine. 
-Marwah – detection oracles and reporting.
+Fiza Iman (https://github.com/f1za1man) – request engine. 
+Marwah Ghazanfar (https://github.com/MarwahGhazanfar/) – detection oracles and reporting.
 Penetration Testing (CY-443), Fall 2026, Air University, Islamabad.
