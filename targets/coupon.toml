@@ -1,0 +1,20 @@
+[target]
+name = "juice-shop-coupon"
+base_url = "http://localhost:3000"
+flaw_class = "coupon"              # coupon | stock | wallet | idempotency
+
+[scope]
+allowed_hosts = ["localhost", "127.0.0.1"]   # the ONLY hosts the engine may touch
+
+[auth]
+type = "bearer"                    # none | bearer | cookie
+login_url = "http://localhost:3000/rest/user/login"
+username = "test@test.local"
+password = "test"                  # lab credentials only
+
+[attack]
+endpoint = "/rest/basket/1/coupon/TESTCOUPON"
+method = "POST"
+concurrency = 20                   # N requests per batch
+runs = 10                          # repeats per mode
+body = ""
