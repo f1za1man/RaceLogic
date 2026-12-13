@@ -12,11 +12,11 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 3.86,
+        "latency_ms": 2.39,
         "sent_offset_ms": 0.0,
         "error": null
       },
@@ -25,12 +25,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 2.68,
-        "sent_offset_ms": 4.01,
+        "latency_ms": 1.52,
+        "sent_offset_ms": 2.47,
         "error": null
       },
       {
@@ -38,12 +38,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 1.93,
-        "sent_offset_ms": 6.77,
+        "latency_ms": 1.36,
+        "sent_offset_ms": 4.08,
         "error": null
       }
     ]
@@ -61,11 +61,11 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 2.02,
+        "latency_ms": 1.52,
         "sent_offset_ms": 0.0,
         "error": null
       },
@@ -74,12 +74,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 1.86,
-        "sent_offset_ms": 2.1,
+        "latency_ms": 1.41,
+        "sent_offset_ms": 1.58,
         "error": null
       },
       {
@@ -87,12 +87,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 1.73,
-        "sent_offset_ms": 4.03,
+        "latency_ms": 1.27,
+        "sent_offset_ms": 3.05,
         "error": null
       }
     ]
@@ -110,12 +110,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 25.08,
-        "sent_offset_ms": 1.63,
+        "latency_ms": 17.22,
+        "sent_offset_ms": 1.35,
         "error": null
       },
       {
@@ -123,12 +123,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 22.08,
-        "sent_offset_ms": 3.09,
+        "latency_ms": 15.52,
+        "sent_offset_ms": 2.76,
         "error": null
       },
       {
@@ -136,12 +136,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 18.34,
-        "sent_offset_ms": 1.09,
+        "latency_ms": 14.35,
+        "sent_offset_ms": 0.77,
         "error": null
       }
     ]
@@ -159,12 +159,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 27.36,
-        "sent_offset_ms": 1.33,
+        "latency_ms": 7.63,
+        "sent_offset_ms": 1.42,
         "error": null
       },
       {
@@ -172,12 +172,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 26.76,
-        "sent_offset_ms": 2.75,
+        "latency_ms": 18.87,
+        "sent_offset_ms": 1.23,
         "error": null
       },
       {
@@ -185,12 +185,12 @@
         "status": 200,
         "headers": {
           "server": "BaseHTTP/0.6 Python/3.14.10",
-          "date": "Sun, 13 Dec 2026 07:07:41 GMT",
+          "date": "Sun, 13 Dec 2026 07:23:32 GMT",
           "content-type": "application/json"
         },
         "body": "{\"ok\": true}",
-        "latency_ms": 15.61,
-        "sent_offset_ms": 0.75,
+        "latency_ms": 19.32,
+        "sent_offset_ms": 0.59,
         "error": null
       }
     ]
@@ -209,7 +209,7 @@
         "headers": {},
         "body": "{\"ok\": true}",
         "latency_ms": 0.0,
-        "sent_offset_ms": 0.004,
+        "sent_offset_ms": 0.002,
         "error": null
       },
       {
@@ -218,7 +218,7 @@
         "headers": {},
         "body": "{\"ok\": true}",
         "latency_ms": 0.0,
-        "sent_offset_ms": 0.024,
+        "sent_offset_ms": 0.017,
         "error": null
       },
       {
@@ -227,7 +227,7 @@
         "headers": {},
         "body": "{\"ok\": true}",
         "latency_ms": 0.0,
-        "sent_offset_ms": 0.054,
+        "sent_offset_ms": 0.027,
         "error": null
       }
     ]
@@ -255,7 +255,7 @@
         "headers": {},
         "body": "{\"ok\": true}",
         "latency_ms": 0.0,
-        "sent_offset_ms": 0.446,
+        "sent_offset_ms": 0.02,
         "error": null
       },
       {
@@ -264,7 +264,7 @@
         "headers": {},
         "body": "{\"ok\": true}",
         "latency_ms": 0.0,
-        "sent_offset_ms": 0.734,
+        "sent_offset_ms": 0.032,
         "error": null
       }
     ]
