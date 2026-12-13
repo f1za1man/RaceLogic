@@ -1,0 +1,218 @@
+[
+  {
+    "flaw_class": "coupon",
+    "mode": "naive",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "coupon",
+    "mode": "naive",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 3,
+    "detection_rate_percent": 100.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "coupon",
+    "mode": "sequential",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "coupon",
+    "mode": "sequential",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 0,
+    "detection_rate_percent": 0.0,
+    "confidence": "BASELINE"
+  },
+  {
+    "flaw_class": "coupon",
+    "mode": "single_packet",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "coupon",
+    "mode": "single_packet",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 3,
+    "detection_rate_percent": 100.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "idempotency",
+    "mode": "naive",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "idempotency",
+    "mode": "naive",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 3,
+    "detection_rate_percent": 100.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "idempotency",
+    "mode": "sequential",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "idempotency",
+    "mode": "sequential",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 0,
+    "detection_rate_percent": 0.0,
+    "confidence": "BASELINE"
+  },
+  {
+    "flaw_class": "idempotency",
+    "mode": "single_packet",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "idempotency",
+    "mode": "single_packet",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 3,
+    "detection_rate_percent": 100.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "stock",
+    "mode": "naive",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "stock",
+    "mode": "naive",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 3,
+    "detection_rate_percent": 100.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "stock",
+    "mode": "sequential",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "stock",
+    "mode": "sequential",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 0,
+    "detection_rate_percent": 0.0,
+    "confidence": "BASELINE"
+  },
+  {
+    "flaw_class": "stock",
+    "mode": "single_packet",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "stock",
+    "mode": "single_packet",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 3,
+    "detection_rate_percent": 100.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "wallet",
+    "mode": "naive",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "wallet",
+    "mode": "naive",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 3,
+    "detection_rate_percent": 100.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "wallet",
+    "mode": "sequential",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "wallet",
+    "mode": "sequential",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 0,
+    "detection_rate_percent": 0.0,
+    "confidence": "BASELINE"
+  },
+  {
+    "flaw_class": "wallet",
+    "mode": "single_packet",
+    "target_type": "protected",
+    "total_runs": 3,
+    "detections": 0,
+    "false_positive_rate_percent": 0.0,
+    "confidence": "HIGH"
+  },
+  {
+    "flaw_class": "wallet",
+    "mode": "single_packet",
+    "target_type": "vulnerable",
+    "total_runs": 3,
+    "detections": 3,
+    "detection_rate_percent": 100.0,
+    "confidence": "HIGH"
+  }
+]

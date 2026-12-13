@@ -1,3 +1,14 @@
 .venv/
 __pycache__/
 *.pyc
+
+# Local environments and generated files
+.venv/
+**/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Local secrets and temporary files
+.env
+.env.*

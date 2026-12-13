@@ -1,10 +1,8 @@
-"""RaceLogic Module 7: orchestrator.
+"""RaceLogic engine orchestrator."""
 
-Ties the whole engine together: authenticate once, then run all three timing
-modes (sequential, naive, single_packet), each repeated `runs` times. Returns
-the full list of ResultSets -- 3 modes x runs per endpoint -- for the
-detection side to judge."""
 from __future__ import annotations
+
+import httpx
 
 from racelogic.config import Config
 from racelogic.session import authenticate
@@ -20,10 +18,30 @@ MODES = {
 }
 
 
+def reset_target(cfg: Config) -> None:
+    endpoint = cfg.attack.reset_endpoint
+
+    if not endpoint:
+        return
+
+    url = cfg.target.base_url.rstrip("/") + "/" + endpoint.lstrip("/")
+
+    response = httpx.post(url, timeout=10)
+    response.raise_for_status()
+
+
 def run_engine(cfg: Config) -> list[ResultSet]:
     headers = authenticate(cfg)
     results: list[ResultSet] = []
+
     for mode_name, runner in MODES.items():
         for run_id in range(cfg.attack.runs):
-            results.append(runner(cfg, run_id=run_id, extra_headers=headers))
+            reset_target(cfg)
+            result = runner(
+                cfg,
+                run_id=run_id,
+                extra_headers=headers,
+            )
+            results.append(result)
+
     return results

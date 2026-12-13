@@ -1,0 +1,18 @@
+[target]
+name = "flask-coupon-protected"
+base_url = "http://127.0.0.1:5000"
+flaw_class = "coupon"
+
+[scope]
+allowed_hosts = ["127.0.0.1", "localhost"]
+
+[auth]
+type = "none"
+
+[attack]
+endpoint = "/coupon/protected"
+method = "POST"
+concurrency = 10
+runs = 3
+body = ""
+reset_endpoint = "/reset"

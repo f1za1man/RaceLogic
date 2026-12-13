@@ -36,7 +36,8 @@ class AttackConfig(BaseModel):
     concurrency: int = 20
     runs: int = 10
     body: str = ""
-
+    headers: dict[str, str] = {}
+    reset_endpoint: str | None = None
 
 class Config(BaseModel):
     target: TargetConfig
