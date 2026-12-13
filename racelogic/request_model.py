@@ -26,7 +26,7 @@ class AttackRequest:
 
 def build_request(cfg: Config, extra_headers: dict[str, str] | None = None) -> AttackRequest:
     """Build the single attack request described by the target config."""
-    headers: dict[str, str] = {}
+    headers: dict[str, str] = dict(cfg.attack.headers)
     if cfg.attack.body:
         headers["Content-Type"] = "application/json"
     if extra_headers:
